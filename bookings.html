@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="CSS/bookings.css">
+  <script src="js/script.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Book an Appointment</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="bookings.html">Book Appointment</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section>
+  <h2>Appointment Form</h2>
+
+  <!-- FORM REQUIREMENT -->
+  <form id="appointment-form">
+    
+    <label>
+      Full Name:
+      <input type="text" id="name" required>
+    </label>
+
+    <label>
+      Email:
+      <input type="email" id="email" required>
+    </label>
+
+    <label>
+      Service Type:
+      <select id="service" required>
+        <option value="">Select Service</option>
+        <option value="Consultation">Consultation</option>
+        <option value="Medical Checkup">Medical Checkup</option>
+        <option value="Business Meeting">Business Meeting</option>
+      </select>
+    </label>
+
+    <label>
+      Appointment Date:
+      <input type="date" id="date" required>
+    </label>
+
+    <label>
+      Appointment Time:
+      <input type="time" id="time" required>
+    </label>
+
+    <button type="submit">Schedule Appointment</button>
+
+  </form>
+</section>
+
+<section>
+  <h2>Scheduled Appointments</h2>
+  <ul id="appointment-list"></ul>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Appointment Booking System</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
